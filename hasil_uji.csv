@@ -1,0 +1,21 @@
+algoritma,ukuran,waktu_ms,memori_mb,kedalaman,nilai,layak_kantor,layak_hp,status,keterangan
+Divide and Conquer,50,0.06,0.015,2,381.0,Ya,Ya,selesai,tujuan=4210; rute=0-3406-4210
+Greedy (Dijkstra),50,0.024,0.005,0,381.0,Ya,Ya,selesai,tujuan=4210; rute=0-3406-4210
+Divide and Conquer,250,0.479,0.057,4,245.0,Ya,Ya,selesai,tujuan=3251; rute=0-2740-3251
+Greedy (Dijkstra),250,0.121,0.028,0,245.0,Ya,Ya,selesai,tujuan=3251; rute=0-2740-3251
+Divide and Conquer,1000,3.926,0.223,6,172.0,Ya,Ya,selesai,tujuan=748; rute=0-1277-2735-748
+Greedy (Dijkstra),1000,0.331,0.121,0,172.0,Ya,Ya,selesai,tujuan=748; rute=0-1277-2735-748
+Divide and Conquer,5000,87.43,1.588,9,191.0,Ya,Ya,selesai,tujuan=4999; rute=0-4041-3824-1832-1998-3235-4999
+Greedy (Dijkstra),5000,18.733,0.921,0,191.0,Ya,Ya,selesai,tujuan=4999; rute=0-4041-3824-1832-1998-3235-4999
+Dynamic Programming,15,0.082,0.01,0,2637.0,Ya,Ya,selesai,W=150; barang=10; berat=149; pelanggaran=4
+Backtracking,15,0.071,0.004,16,2637.0,Ya,Ya,selesai,W=150; barang=10; berat=149; pelanggaran=4
+Backtracking + aturan pasangan,15,1.754,0.017,16,2136.0,Ya,Ya,selesai,W=150; barang=7; berat=146; pelanggaran=0
+Dynamic Programming,100,0.566,0.39,0,17204.0,Ya,Ya,selesai,W=1000; barang=58; berat=999; pelanggaran=11
+Backtracking,100,1.523,0.02,101,17204.0,Ya,Ya,selesai,W=1000; barang=58; berat=999; pelanggaran=11
+Backtracking + aturan pasangan,100,10000.526,0.074,101,15352.0,Tidak,Tidak,lewat 10 detik (nilai belum tentu optimal),W=1000; barang=55; berat=1000; pelanggaran=0
+Dynamic Programming,500,3.433,9.577,0,90037.0,Ya,Ya,selesai,W=5000; barang=278; berat=5000; pelanggaran=11
+Backtracking,500,8.056,0.095,501,90037.0,Ya,Ya,selesai,W=5000; barang=278; berat=5000; pelanggaran=11
+Backtracking + aturan pasangan,500,10000.33,0.36,445,88156.0,Tidak,Tidak,lewat 10 detik (nilai belum tentu optimal),W=5000; barang=276; berat=4999; pelanggaran=0
+Dynamic Programming,2000,46.723,152.749,0,367476.0,Ya,Tidak,selesai,W=20000; barang=1091; berat=20000; pelanggaran=11
+Backtracking,2000,183.315,0.399,1105,367476.0,Ya,Tidak,selesai,W=20000; barang=1091; berat=20000; pelanggaran=11
+Backtracking + aturan pasangan,2000,10001.651,1.104,1801,365585.0,Tidak,Tidak,lewat 10 detik (nilai belum tentu optimal),W=20000; barang=1089; berat=20000; pelanggaran=0
